@@ -31,6 +31,7 @@ __all__ = ['xQML', 'Bins', 'set_threads']
 class xQML(object):
     """ Main class to handle the spectrum estimation """
     def __init__(self, maskA, maskB, bins, clth,
+                 cross=True,
                  NA=None, NB=None,
                  FA=None, FAmask=None,
                  FB=None, FBmask=None,
@@ -65,7 +66,7 @@ class xQML(object):
         if nthreads>0:
             set_threads(nthreads)
         self.bias = None
-        self.cross = NB is not None
+        self.cross = cross
         # NA/NB can both be None if we just need to compute Pl
         if NA is not None:
             self.NA = NA.astype(np.float64)

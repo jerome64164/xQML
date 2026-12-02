@@ -20,4 +20,8 @@ MANIFEST
 .idea/
 src/_libcov.c
 local/
-__pycache__/
+__pycache__/venv/
+.ipynb_checkpoints/
+*.so
+build/
+*.egg-info/
